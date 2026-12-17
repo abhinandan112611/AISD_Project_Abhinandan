@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables (anywhere) - keep the example file
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+
+# Machine learning files (rebuild with: python -m app.ml.train_model)
+*.joblib
+*.pkl
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Build output
+dist/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

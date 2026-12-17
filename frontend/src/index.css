@@ -1,0 +1,108 @@
+/* =====================================================
+   THEME — change the whole look here.
+   Light, quiet palette: warm greys, one muted accent,
+   muted status colours used only as small badges.
+===================================================== */
+
+:root {
+  /* Surfaces */
+  --color-bg: #f7f6f4;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f1efec;
+  --color-surface-hover: #f4f2ef;
+
+  /* Borders */
+  --color-border: #dcd9d4;
+  --color-border-strong: #c4c0ba;
+
+  /* Text */
+  --color-text: #1f1e1c;
+  --color-text-secondary: #67645f;
+  --color-text-muted: #8e8a84;
+
+  /* Accent (buttons, links, active nav) — muted teal-grey */
+  --color-accent: #4d6b68;
+  --color-accent-hover: #3f5956;
+  --color-accent-soft: #e6ecea;
+  --color-on-accent: #ffffff;
+
+  /* Severity / status (badges only) */
+  --color-critical: #9a4a45;
+  --color-critical-bg: #f3e6e4;
+  --color-high: #8f6b2c;
+  --color-high-bg: #f4ede0;
+  --color-medium: #666b3a;
+  --color-medium-bg: #edefe2;
+  --color-low: #6b6863;
+  --color-low-bg: #efedea;
+  --color-success: #4f6b52;
+  --color-success-bg: #e6eee6;
+
+  /* Charts (same muted palette) */
+  --chart-1: #4d6b68;
+  --chart-2: #9a4a45;
+  --chart-3: #8f6b2c;
+  --chart-4: #666b3a;
+  --chart-5: #8e8a84;
+  --chart-grid: #e7e4df;
+
+  /* Type & shape */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-md: 15px;
+  --text-lg: 18px;
+  --text-xl: 22px;
+  --text-2xl: 28px;
+  --radius-sm: 4px;
+  --radius: 6px;
+  --radius-lg: 8px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --sidebar-width: 240px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.5;
+  background: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
